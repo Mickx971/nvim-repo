@@ -1,0 +1,2 @@
+# nvim-repo
+Nvim configuration
